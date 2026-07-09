@@ -1,0 +1,10 @@
+[project]
+name = "wrapdoc-cli"
+version = "0.1.0"
+description = "Wrap markdown prose to a fixed width while leaving code blocks alone."
+authors = [{ name = "Thijs Smit" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.wrapdoc]
+default_width = 88
